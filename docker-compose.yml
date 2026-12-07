@@ -1,0 +1,10 @@
+services:
+  trainer:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Slow simulated disk so prefetch/correction interleaving is visible.
+      READ_DELAY_MS: "1000"
+      BATCH_SIZE: "8"
+      PREFETCH_DEPTH: "2"
