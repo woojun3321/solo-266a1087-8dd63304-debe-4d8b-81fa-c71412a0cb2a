@@ -1,0 +1,7 @@
+{
+  "_comment": "质检员第二次补标：补齐剩余 2 片（均为良品）。",
+  "supplements": [
+    {"piece_id": "T04", "label": 0},
+    {"piece_id": "T12", "label": 0}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "_comment": "质检员第一次补标：10 片（T04、T12 暂不补，保持待补标）。任一项无效则整次退回。",
+  "supplements": [
+    {"piece_id": "T01", "label": 0},
+    {"piece_id": "T02", "label": 0},
+    {"piece_id": "T03", "label": 0},
+    {"piece_id": "T05", "label": 1},
+    {"piece_id": "T06", "label": 1},
+    {"piece_id": "T07", "label": 1},
+    {"piece_id": "T08", "label": 1},
+    {"piece_id": "T09", "label": 1},
+    {"piece_id": "T10", "label": 0},
+    {"piece_id": "T11", "label": 1}
+  ]
+}

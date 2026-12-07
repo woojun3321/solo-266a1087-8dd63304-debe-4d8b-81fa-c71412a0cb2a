@@ -2,8 +2,18 @@
 from __future__ import annotations
 
 import threading
+from dataclasses import dataclass
 
 import numpy as np
+
+
+@dataclass(frozen=True)
+class ModelSnapshot:
+    """Immutable copy of the complete model after the latest finished batch."""
+
+    weights: tuple[float, ...]
+    bias: float
+    batches_trained: int
 
 
 class LogisticClassifier:
@@ -34,6 +44,20 @@ class LogisticClassifier:
             loss = float(-(ya * np.log(p) + (1 - ya) * np.log(1 - p)).mean())
             self._batches_trained += 1
         return loss
+
+    def snapshot(self) -> ModelSnapshot:
+        """Return a deep-enough copy of the full current model.
+
+        Used by trial evaluation opening: the trial freezes the model of the
+        most recently completed training batch, so later ``partial_fit``
+        calls (subsequent training) cannot change trial scores.
+        """
+        with self._lock:
+            return ModelSnapshot(
+                weights=tuple(float(w) for w in self._w),
+                bias=float(self._b),
+                batches_trained=self._batches_trained,
+            )
 
     def state(self) -> dict:
         with self._lock:

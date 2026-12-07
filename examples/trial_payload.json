@@ -1,0 +1,19 @@
+{
+  "_comment": "判废阈值试评开评请求：12 片独立试片（特征与 data/samples.jsonl 同构的五项归一化特征），label 为训练员登记的原有良品(0)/划痕(1)标签；max_false_reject=误剔允许件数，max_missed=漏检允许件数。该场景在全新服务上先训练 3 批后开评，结果可复现（见 examples/trial_demo.sh 与 tests/test_trials.py）。",
+  "max_false_reject": 1,
+  "max_missed": 2,
+  "pieces": [
+    {"piece_id": "T01", "label": 0, "features": {"length_mm": 0.20, "width_mm": 0.30, "depth_um": 0.20, "contrast": 0.25, "edge_sharpness": 0.20}},
+    {"piece_id": "T02", "label": 0, "features": {"length_mm": 0.35, "width_mm": 0.25, "depth_um": 0.30, "contrast": 0.20, "edge_sharpness": 0.30}},
+    {"piece_id": "T03", "label": 0, "features": {"length_mm": 0.45, "width_mm": 0.40, "depth_um": 0.35, "contrast": 0.40, "edge_sharpness": 0.35}},
+    {"piece_id": "T04", "label": 0, "features": {"length_mm": 0.50, "width_mm": 0.55, "depth_um": 0.50, "contrast": 0.50, "edge_sharpness": 0.50}},
+    {"piece_id": "T05", "label": 1, "features": {"length_mm": 0.55, "width_mm": 0.50, "depth_um": 0.55, "contrast": 0.55, "edge_sharpness": 0.45}},
+    {"piece_id": "T06", "label": 1, "features": {"length_mm": 0.60, "width_mm": 0.65, "depth_um": 0.60, "contrast": 0.60, "edge_sharpness": 0.65}},
+    {"piece_id": "T07", "label": 1, "features": {"length_mm": 0.70, "width_mm": 0.75, "depth_um": 0.70, "contrast": 0.75, "edge_sharpness": 0.70}},
+    {"piece_id": "T08", "label": 1, "features": {"length_mm": 0.80, "width_mm": 0.70, "depth_um": 0.80, "contrast": 0.80, "edge_sharpness": 0.75}},
+    {"piece_id": "T09", "label": 1, "features": {"length_mm": 0.90, "width_mm": 0.85, "depth_um": 0.90, "contrast": 0.85, "edge_sharpness": 0.90}},
+    {"piece_id": "T10", "label": 0, "features": {"length_mm": 0.15, "width_mm": 0.20, "depth_um": 0.10, "contrast": 0.15, "edge_sharpness": 0.10}},
+    {"piece_id": "T11", "label": 1, "features": {"length_mm": 0.68, "width_mm": 0.62, "depth_um": 0.70, "contrast": 0.66, "edge_sharpness": 0.72}},
+    {"piece_id": "T12", "label": 0, "features": {"length_mm": 0.42, "width_mm": 0.38, "depth_um": 0.44, "contrast": 0.36, "edge_sharpness": 0.40}}
+  ]
+}

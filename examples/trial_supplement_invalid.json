@@ -1,0 +1,9 @@
+{
+  "_comment": "故意包含三类无效项的补标批次：未知试片 GHOST、非法标签 3、批内重复 T04。服务必须 422 整次退回、一项都不生效。",
+  "supplements": [
+    {"piece_id": "T04", "label": 0},
+    {"piece_id": "T04", "label": 1},
+    {"piece_id": "GHOST", "label": 1},
+    {"piece_id": "T05", "label": 3}
+  ]
+}
